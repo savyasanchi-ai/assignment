@@ -1,0 +1,2 @@
+This is line 1 of my Git assignment.
+This is line 2 of my Git assignment.
